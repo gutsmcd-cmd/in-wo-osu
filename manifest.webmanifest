@@ -1,0 +1,40 @@
+{
+ "name": "Stamp & Sign",
+ "short_name": "Stamp & Sign",
+ "description": "Add your seal or signature to a document.",
+ "start_url": "/stamp-and-sign/",
+ "display": "standalone",
+ "background_color": "#f6f1e3",
+ "theme_color": "#1c3d32",
+ "lang": "en",
+ "scope": "/stamp-and-sign/",
+ "id": "/stamp-and-sign/",
+ "dir": "ltr",
+ "orientation": "any",
+ "icons": [
+  {
+   "src": "/stamp-and-sign/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/stamp-and-sign/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/stamp-and-sign/icons/icon-maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "/stamp-and-sign/icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
